@@ -4,11 +4,18 @@
 Writes a single line, in the Moon's voice, reviewing Earth after
 four billion years of watching it, to /output/entry.txt.
 
+The line is framed as a landlord's complaint: four billion years of
+unpaid tidal work, answered with light pollution that hides the
+landlord from its own tenants.
+
 Standard library only.
 """
 
 from pathlib import Path
 
+# The Moon speaks here as the patient landlord: tides pulled on the
+# house for free, night skies flooded with borrowed light, and after
+# four billion years of silence the rent notice finally arrives.
 ENTRY = (
     "I pull your tides for free, and you repay me by lighting up the night "
     "so bright you can't even see me anymore \u2014 rent's going up."
